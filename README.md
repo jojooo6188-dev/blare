@@ -30,6 +30,9 @@ BOM:
 | M3x8mm Screws | 4 | Fasteners |
 | M3x16mm Screws | 4 | Fasteners |
 
+onshape link 
+https://cad.onshape.com/documents/e6f74a994c64c206771851cd/w/88e2e367145a40b2c174e7c6/e/90cdb553d3462570495c5e02
+
 
 
 
