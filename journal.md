@@ -1,3 +1,4 @@
+#journal entery # December 2, 2026: full build 
 made the schematic first 
 chose to use 4 buttons and to add the connector next to the microcontroller 
 
