@@ -15,17 +15,22 @@ its my first time 3d modeling and tbh it's one of the worst experiences for me  
 
 BOM:
 
-4x Cherry MX Switches
-1x Seeed Studio XIAO ESP32C3
-1x 2.25in TFT display
-1x 3.3V Buzzer
-1x blare PCB
-4x White Blank DSA Keycaps
-1x 2.54mm 8 Pin Male Header
-8x 20cm Female-Female Jumper Wires (for connecting the screen)
-4x M3x5x4 Heatset Inserts
-4x M3x8mm Screws
-4x M3x16mm Screws
+
+| Part | Qty | Notes |
+| --- | --- | --- |
+| Cherry MX Switches | 4 | Control buttons |
+| Seeed Studio XIAO ESP32C3 | 1 | Microcontroller |
+| 2.25in TFT Display | 1 | ST7789 (284x76) |
+| 3.3V Buzzer | 1 | Alarm sound |
+| BLARE PCB | 1 | Custom PCB |
+| White Blank DSA Keycaps | 4 | Switch caps |
+| 2.54mm 8 Pin Male Header | 1 | Pin header |
+| 20cm Female-Female Jumper Wires | 8 | Connecting the screen |
+| M3x5x4 Heatset Inserts | 4 | Case inserts |
+| M3x8mm Screws | 4 | Fasteners |
+| M3x16mm Screws | 4 | Fasteners |
+
+
 
 
 #schematic / pcb / 3d case 
